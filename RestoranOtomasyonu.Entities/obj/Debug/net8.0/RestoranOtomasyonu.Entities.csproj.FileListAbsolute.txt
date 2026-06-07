@@ -1,0 +1,11 @@
+C:\Users\melek\Downloads\ConsoleApp1\ConsoleApp9\ConsoleApp1\ConsoleApp1\ConsoleApp1\RestoranOtomasyonu.Entities\bin\Debug\net8.0\RestoranOtomasyonu.Entities.deps.json
+C:\Users\melek\Downloads\ConsoleApp1\ConsoleApp9\ConsoleApp1\ConsoleApp1\ConsoleApp1\RestoranOtomasyonu.Entities\bin\Debug\net8.0\RestoranOtomasyonu.Entities.dll
+C:\Users\melek\Downloads\ConsoleApp1\ConsoleApp9\ConsoleApp1\ConsoleApp1\ConsoleApp1\RestoranOtomasyonu.Entities\bin\Debug\net8.0\RestoranOtomasyonu.Entities.pdb
+C:\Users\melek\Downloads\ConsoleApp1\ConsoleApp9\ConsoleApp1\ConsoleApp1\ConsoleApp1\RestoranOtomasyonu.Entities\obj\Debug\net8.0\RestoranOtomasyonu.Entities.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\melek\Downloads\ConsoleApp1\ConsoleApp9\ConsoleApp1\ConsoleApp1\ConsoleApp1\RestoranOtomasyonu.Entities\obj\Debug\net8.0\RestoranOtomasyonu.Entities.AssemblyInfoInputs.cache
+C:\Users\melek\Downloads\ConsoleApp1\ConsoleApp9\ConsoleApp1\ConsoleApp1\ConsoleApp1\RestoranOtomasyonu.Entities\obj\Debug\net8.0\RestoranOtomasyonu.Entities.AssemblyInfo.cs
+C:\Users\melek\Downloads\ConsoleApp1\ConsoleApp9\ConsoleApp1\ConsoleApp1\ConsoleApp1\RestoranOtomasyonu.Entities\obj\Debug\net8.0\RestoranOtomasyonu.Entities.csproj.CoreCompileInputs.cache
+C:\Users\melek\Downloads\ConsoleApp1\ConsoleApp9\ConsoleApp1\ConsoleApp1\ConsoleApp1\RestoranOtomasyonu.Entities\obj\Debug\net8.0\RestoranOtomasyonu.Entities.dll
+C:\Users\melek\Downloads\ConsoleApp1\ConsoleApp9\ConsoleApp1\ConsoleApp1\ConsoleApp1\RestoranOtomasyonu.Entities\obj\Debug\net8.0\refint\RestoranOtomasyonu.Entities.dll
+C:\Users\melek\Downloads\ConsoleApp1\ConsoleApp9\ConsoleApp1\ConsoleApp1\ConsoleApp1\RestoranOtomasyonu.Entities\obj\Debug\net8.0\RestoranOtomasyonu.Entities.pdb
+C:\Users\melek\Downloads\ConsoleApp1\ConsoleApp9\ConsoleApp1\ConsoleApp1\ConsoleApp1\RestoranOtomasyonu.Entities\obj\Debug\net8.0\ref\RestoranOtomasyonu.Entities.dll

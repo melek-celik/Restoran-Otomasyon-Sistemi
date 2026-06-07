@@ -1,0 +1,15 @@
+C:\Users\melek\Downloads\ConsoleApp1\ConsoleApp9\ConsoleApp1\ConsoleApp1\ConsoleApp1\RestoranOtomasyonu.Business\bin\Debug\net8.0\RestoranOtomasyonu.Business.deps.json
+C:\Users\melek\Downloads\ConsoleApp1\ConsoleApp9\ConsoleApp1\ConsoleApp1\ConsoleApp1\RestoranOtomasyonu.Business\bin\Debug\net8.0\RestoranOtomasyonu.Business.dll
+C:\Users\melek\Downloads\ConsoleApp1\ConsoleApp9\ConsoleApp1\ConsoleApp1\ConsoleApp1\RestoranOtomasyonu.Business\bin\Debug\net8.0\RestoranOtomasyonu.Business.pdb
+C:\Users\melek\Downloads\ConsoleApp1\ConsoleApp9\ConsoleApp1\ConsoleApp1\ConsoleApp1\RestoranOtomasyonu.Business\bin\Debug\net8.0\RestoranOtomasyonu.Entities.dll
+C:\Users\melek\Downloads\ConsoleApp1\ConsoleApp9\ConsoleApp1\ConsoleApp1\ConsoleApp1\RestoranOtomasyonu.Business\bin\Debug\net8.0\RestoranOtomasyonu.Entities.pdb
+C:\Users\melek\Downloads\ConsoleApp1\ConsoleApp9\ConsoleApp1\ConsoleApp1\ConsoleApp1\RestoranOtomasyonu.Business\obj\Debug\net8.0\RestoranOtomasyonu.Business.csproj.AssemblyReference.cache
+C:\Users\melek\Downloads\ConsoleApp1\ConsoleApp9\ConsoleApp1\ConsoleApp1\ConsoleApp1\RestoranOtomasyonu.Business\obj\Debug\net8.0\RestoranOtomasyonu.Business.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\melek\Downloads\ConsoleApp1\ConsoleApp9\ConsoleApp1\ConsoleApp1\ConsoleApp1\RestoranOtomasyonu.Business\obj\Debug\net8.0\RestoranOtomasyonu.Business.AssemblyInfoInputs.cache
+C:\Users\melek\Downloads\ConsoleApp1\ConsoleApp9\ConsoleApp1\ConsoleApp1\ConsoleApp1\RestoranOtomasyonu.Business\obj\Debug\net8.0\RestoranOtomasyonu.Business.AssemblyInfo.cs
+C:\Users\melek\Downloads\ConsoleApp1\ConsoleApp9\ConsoleApp1\ConsoleApp1\ConsoleApp1\RestoranOtomasyonu.Business\obj\Debug\net8.0\RestoranOtomasyonu.Business.csproj.CoreCompileInputs.cache
+C:\Users\melek\Downloads\ConsoleApp1\ConsoleApp9\ConsoleApp1\ConsoleApp1\ConsoleApp1\RestoranOtomasyonu.Business\obj\Debug\net8.0\Restoran.3DD9C440.Up2Date
+C:\Users\melek\Downloads\ConsoleApp1\ConsoleApp9\ConsoleApp1\ConsoleApp1\ConsoleApp1\RestoranOtomasyonu.Business\obj\Debug\net8.0\RestoranOtomasyonu.Business.dll
+C:\Users\melek\Downloads\ConsoleApp1\ConsoleApp9\ConsoleApp1\ConsoleApp1\ConsoleApp1\RestoranOtomasyonu.Business\obj\Debug\net8.0\refint\RestoranOtomasyonu.Business.dll
+C:\Users\melek\Downloads\ConsoleApp1\ConsoleApp9\ConsoleApp1\ConsoleApp1\ConsoleApp1\RestoranOtomasyonu.Business\obj\Debug\net8.0\RestoranOtomasyonu.Business.pdb
+C:\Users\melek\Downloads\ConsoleApp1\ConsoleApp9\ConsoleApp1\ConsoleApp1\ConsoleApp1\RestoranOtomasyonu.Business\obj\Debug\net8.0\ref\RestoranOtomasyonu.Business.dll
